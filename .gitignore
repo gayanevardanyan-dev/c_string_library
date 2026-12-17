@@ -1,0 +1,7 @@
+string_test
+*.o
+*.a
+*.so
+*.dylib
+.DS_Store
+.vscode/
